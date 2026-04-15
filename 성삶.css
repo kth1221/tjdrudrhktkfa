@@ -1,0 +1,65 @@
+body {
+    background-color: #01321f;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-top: 50px;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.quiz {
+    width: 400px;
+    /* 너비를 400px 정도로 조절 */
+    background-color: #fff8e6;
+    padding: 30px;
+    /* 안쪽 여백 추가 */
+    border-radius: 12px;
+    /* 모서리를 부드럽게 */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    /* 그림자로 입체감 주기 */
+}
+
+/* 제목 */
+.ttl { 
+    margin-top: 0px;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+/* 문제 */
+.cts {
+    font-size: 18px;
+    margin-top: -10px;
+    line-height: 1.5;
+    font-weight: 320;
+}
+
+/* 선지 */
+.option {
+    font-weight: 600;
+    background-color: #e6dfcc;
+    border-radius: 5px;
+    margin-bottom: 0px;
+    display: flex;
+    flex-wrap: wrap; /* 자리가 부족하면 다음 줄로 */
+    gap: 15px;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 20px;
+    padding: 20px;
+}
+
+
+
+.correct:hover {
+    background-color: yellow;
+    color: indigo;
+    cursor: none;
+}
+
+.incorrect:hover {
+    background-color: red;
+    color: cyan;
+    cursor: none;
+}
